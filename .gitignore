@@ -1,3 +1,6 @@
 build
 install
 log
+# runtime sim state (written by ik_go.py --sim / pose.py)
+ik_sim_state.json
+__pycache__/
